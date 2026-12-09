@@ -1,0 +1,36 @@
+course:
+  title: "Navigating the AlphaFold database"
+  subtitle: "Quick tour"
+  hero_kicker_text: "Online tutorial"
+  slug: "Navigating-alphafold-database"
+  image: ""
+  training_url: "https://www.ebi.ac.uk/training/online/courses/navigating-alphafold-database/"
+
+languages:
+  - code: en
+    name: English
+
+labels:
+  time_to_complete_text: "Time to complete"
+  time_to_complete_value: "1 hour"
+  difficulty_text: "Difficulty"
+  difficulty_value: ""
+  last_updated_text: "Last reviewed"
+  last_updated_value: "October 2025"
+  written_by_text: "Written by"
+  written_by_name:
+    - name: "Paulyna Gabriela Magana Gomez"
+      profile_url: null
+      orcid: null
+    - name: "Ivanna Pidruchna"
+      profile_url: null
+      orcid: null
+  translated_by_text: null
+  translated_by_name:
+    - name: null
+      profile_url: null
+      orcid: null
+  next: "Next"
+  previous: "Previous"
+  contents: "Contents"
+  language: "Language"

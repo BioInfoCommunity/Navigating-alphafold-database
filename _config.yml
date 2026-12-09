@@ -1,0 +1,4 @@
+# Course-specific values. The rest of the config comes from course-template.
+title: "Navigating the AlphaFold database"
+description: "A guide to using the AlphaFold Protein Structure Database to find, interpret and download predicted structures."
+url: "https://bioinfocommunity.github.io/Navigating-alphafold-database"
