@@ -4,11 +4,11 @@ This repository contains the English course content adapted from [EMBL-EBI Train
 
 The site uses the shared [BioInfoCommunity course-template](https://github.com/BioInfoCommunity/course-template) for its Jekyll layout, navigation, pull request linting, and GitHub Pages deployment workflow.
 
-## Import review required
+## Import notes
 
-The WordPress importer brought across the 17 course pages. The source audit identified one H5P activity, one iframe embedding the AFDB website, and one Formidable feedback form that the importer does not migrate. The iframe page includes a link to the AFDB, but the embed itself is not preserved. Review the source pages and decide whether to omit these elements or provide replacements.
+The WordPress importer brought across the 17 course pages. The H5P activity, iframe embedding the AFDB website, and Formidable feedback form are not included, as agreed. The iframe page includes a link to the AFDB, but the embed itself is not preserved.
 
-The course source page does not expose a standalone image URL in its visible HTML. `_data/en.yml` therefore has an empty `course.image` value; provide or approve an image before publishing.
+The course and space-card images use the image exposed by the official EMBL-EBI Training course page.
 
 ## Source and licence
 

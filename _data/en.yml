@@ -3,8 +3,10 @@ course:
   subtitle: "Quick tour"
   hero_kicker_text: "Online tutorial"
   slug: "Navigating-alphafold-database"
-  image: ""
+  image: "https://trainingcontent.embl.org/sites/default/files/book-images/cover%20page%20AFDB.png"
   training_url: "https://www.ebi.ac.uk/training/online/courses/navigating-alphafold-database/"
+  space_url: "https://www.bioinfotraining-community.org/spaces/alphafold/"
+  space_text: "AlphaFold and structural biology"
 
 languages:
   - code: en
