@@ -1,0 +1,695 @@
+<html lang="en" dir="ltr">
+
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	
+	
+	
+	<title>Navigating the AlphaFold database | EMBL-EBI Training</title>
+	<link rel="stylesheet" href="https://assets.emblstatic.net/vf/v2.5.26/css/styles.css" type="text/css">
+
+	<link rel="stylesheet" href="https://ebi.emblstatic.net/web_guidelines/EBI-Icon-fonts/v1.3/fonts.css" type="text/css"
+		media="all" />
+	<style>
+		#ebi-hero-background {
+			background-image: url('https://acxngcvroo.cloudimg.io/v7/www.embl.org/files/wp-content/uploads/Online-tutorial.jpg');
+			background-repeat: no-repeat;
+			background-size: cover;
+		}
+
+		.vf-pagination__item {
+			align-self: center;
+			box-sizing: border-box;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			margin: 0 8px;
+			padding: 0px;
+			position: relative;
+		}
+
+		.vf-pagination__item--previous-page {
+			flex-direction: row-reverse;
+		}
+
+		.vf-pagination__item .vf-pagination__link {
+			align-self: center;
+			display: table;
+		}
+
+		.vf-pagination__item svg {
+			flex-grow: 1;
+			fill: #d0d0ce;
+			min-width: 40px;
+			max-width: 40px;
+			margin-left: 5px;
+			margin-right: 5px;
+			display: table-cell;
+		}
+
+		/* Same spacing between paragraphs, lists and headings as the WordPress course pages
+		   (the course landing page keeps the default spacing, as on the original) */
+		.acc:not(.acc--landing) {
+			--vf-stack-margin: 2rem;
+		}
+
+		.vf-footer__licence {
+			display: flex;
+			align-items: center;
+			gap: 16px;
+			margin-block: 16px;
+		}
+
+		.vf-footer__licence p {
+			margin: 0;
+		}
+
+		.acc .vf-box {
+			--vf-stack-margin: 0;
+			border-width: 1px;
+		}
+	</style>
+	<!-- Google tag (gtag.js) -->
+	  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ENPC1BLM6Z"></script>
+	  <script src="https://wwwdev.ebi.ac.uk/training/online/courses/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+	  <script>
+	    window.dataLayer = window.dataLayer || [];
+	    function gtag(){dataLayer.push(arguments);}
+	    gtag('js', new Date());
+	
+	    gtag('config', 'G-ENPC1BLM6Z');
+	  </script>
+</head>
+
+<body class="vf-body">
+	<div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+		<span data-protection-message-disable="true"></span>
+		<header id="masthead-black-bar" class="clearfix masthead-black-bar | ebi-header-footer vf-content vf-u-fullbleed">
+		</header>
+		<div class="layout-container">
+			<main class="page-content clearfix" role="main">
+				<div class="visually-hidden">
+					<a id="main-content" tabindex="-1">
+					</a>
+				</div>
+
+				
+				<div class="vf-content">
+					<div>
+						<div id="block-ebi-academy-content--89">
+							<div id="ebi-hero-background" style="">
+								<div class="vf-body">
+									<section class="vf-hero | vf-u-fullbleed" style="background:none;">
+										<div class="vf-hero__content | vf-box | vf-stack vf-stack--400" style="min-width:350px">
+											<p class="vf-hero__kicker"><span style="text-transform:uppercase">Online tutorial</span></p>
+											<h2 id="course_title" class="vf-hero__heading">Navigating the AlphaFold database</h2>
+											<p class="vf-hero__subheading">Quick tour</p>
+										</div>
+									</section>
+								</div>
+							</div>
+							<article data-history-node-id="2555" role="article">
+								<div data-history-node-id="2555" role="article">
+									<div class="vf-body published">
+										<div class="vf-u-margin__top--500"></div>
+										<section class="embl-grid">
+											<div class="embl-training__sidebar">
+												<div class="vf-u-margin__top--500"></div>
+												<p class="vf-u-type__text-body--3 vf-u-margin--0">
+													<a class="vf-link vf-link--primary" href="https://www.ebi.ac.uk/training/online/courses/navigating-alphafold-database/">&larr; Back to EMBL-EBI Training</a>
+												</p>
+												<div class="vf-u-margin__top--500"></div>
+												<figure class="vf-figure ebi-academy-book-cover-image">
+
+													<img class="vf-figure__image"
+														src="" alt="">
+
+												</figure>
+												<div class="vf-u-margin__top--500"></div>
+												<p class="vf-u-type__text-body--3 vf-u-margin--0">
+													Time to complete: </p>
+												<p class="vf-u-type__text-body--3 vf-u-margin--0">1 hour</p>
+												</p>
+												<hr class="vf-divider vf-u-margin__bottom-md">
+												<p class="vf-u-type__text-body--3 vf-u-margin--0 vf-u-margin__bottom--xs">
+													Written by:</p>
+												<div class="vf-u-margin__top--100"></div>
+												<ul class="vf-list vf-list--compact vf-u-margin__bottom-md">
+													
+													
+
+													
+													<li class="vf-list__item">
+														
+														Paulyna Gabriela Magana Gomez
+														
+														
+													</li>
+													
+													<li class="vf-list__item">
+														
+														Ivanna Pidruchna
+														
+														
+													</li>
+													
+												</ul>
+												
+
+												
+												<p class="vf-u-type__text-body--3 vf-u-margin--0 vf-u-margin__bottom-md">
+													Last reviewed: October 2025</p>
+												</p>
+												<div class="vf-u-margin__top--500"></div>
+												<hr class="vf-divider vf-u-margin__bottom-md">
+												<!-- Navigation -->
+												
+												
+
+												<div class="vf-tree" data-vf-js-tree aria-expanded="true"
+													data-vf-js-button-hidden-open-text="Open Tree"
+													data-vf-js-button-hidden-close-text="Close Tree" style="height:auto">
+													<div class="vf-tree__inner">
+														<ul class="vf-tree__list vf-tree__list--1 | vf-list" aria-role="tree">
+
+															<!-- Course overview -->
+															<li class="vf-tree__item">
+																<a class="vf-tree__link" href="/Navigating-alphafold-database/en/">
+																	Navigating the AlphaFold database
+																</a>
+															</li>
+															<!--  -->
+															
+															
+
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Navigating-alphafold-database/en/what-is-the-afdb/">
+																	What is the AlphaFold Database?
+																	
+																	<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																		<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																			Open Tree
+																		</p>
+																		<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																			<path
+																				d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																		</svg>
+																	</button>
+																	
+																</a>
+
+																
+																<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--2 | vf-list"
+																	aria-role="group">
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Navigating-alphafold-database/en/what-is-the-afdb/what-data/">
+																			What data are included?
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Navigating-alphafold-database/en/what-is-the-afdb/accessing-searching-afdb/">
+																			Accessing and searching the database
+																			
+																			<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																				<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																					Open Tree
+																				</p>
+																				<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																					<path
+																						d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																				</svg>
+																			</button>
+																			
+																		</a>
+
+																		
+																		<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--3 | vf-list"
+																			aria-role="group">
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Navigating-alphafold-database/en/what-is-the-afdb/accessing-searching-afdb/access-via-website/">
+																					Access via the website
+																					
+																				</a>
+
+																				
+																			</li>
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Navigating-alphafold-database/en/what-is-the-afdb/accessing-searching-afdb/programmatic-access-api/">
+																					Programmatic access (API)
+																					
+																				</a>
+
+																				
+																			</li>
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Navigating-alphafold-database/en/what-is-the-afdb/accessing-searching-afdb/bulk-downloads-ftp/">
+																					Bulk downloads (FTP)
+																					
+																				</a>
+
+																				
+																			</li>
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Navigating-alphafold-database/en/what-is-the-afdb/accessing-searching-afdb/bigquery/">
+																					BigQuery
+																					
+																				</a>
+
+																				
+																			</li>
+																			
+																		</ul>
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Navigating-alphafold-database/en/what-is-the-afdb/when-is-the-alphafold-protein-structure-database-not-an-option/">
+																			When is the AlphaFold Protein Structure Database not an option?
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																</ul>
+																
+
+															</li>
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Navigating-alphafold-database/en/understanding-the-structure-prediction-page/">
+																	Understanding the structure prediction page
+																	
+																	<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																		<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																			Open Tree
+																		</p>
+																		<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																			<path
+																				d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																		</svg>
+																	</button>
+																	
+																</a>
+
+																
+																<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--2 | vf-list"
+																	aria-role="group">
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Navigating-alphafold-database/en/understanding-the-structure-prediction-page/summary-and-model-confidence-tab/">
+																			Summary and Model Confidence tab
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Navigating-alphafold-database/en/understanding-the-structure-prediction-page/domains-tab/">
+																			Domains tab
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Navigating-alphafold-database/en/understanding-the-structure-prediction-page/annotations-tab/">
+																			Annotations tab
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Navigating-alphafold-database/en/understanding-the-structure-prediction-page/similar-proteins-tab/">
+																			Similar Proteins tab
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Navigating-alphafold-database/en/understanding-the-structure-prediction-page/downloading-files/">
+																			Downloading files
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																</ul>
+																
+
+															</li>
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Navigating-alphafold-database/en/citing-the-database/">
+																	Citing the database
+																	
+																</a>
+
+																
+
+															</li>
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Navigating-alphafold-database/en/get-help/">
+																	Getting help and providing feedback
+																	
+																</a>
+
+																
+
+															</li>
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Navigating-alphafold-database/en/your-feedback/">
+																	Your feedback
+																	
+																</a>
+
+																
+
+															</li>
+															
+														</ul>
+													</div>
+												</div>
+												<hr class="vf-divider vf-u-margin__bottom-md">
+
+
+											</div>
+											<!-- Sidebar end -->
+											<div class="acc">
+												<div class="vf-u-margin__top--500"></div>
+												<h1 id="similar-proteins-tab">Similar Proteins tab</h1>
+
+<p>The Similar proteins tab is where you can explore proteins with similar 3D shapes and structures. This is a critical feature because while sequence-based searches (i.e. BLAST) are powerful, they often fail to find distantly related proteins where the amino acid sequence has diverged significantly over evolutionary time.</p>
+
+<p>The tab is divided into two key tables:</p>
+
+<ol>
+  <li>Similar structures</li>
+  <li>Structure similarity cluster</li>
+</ol>
+
+<h2 id="1-similar-structures">1. <strong>Similar structures</strong></h2>
+
+<p>This section uses Foldseek, a fast and accurate algorithm that compares protein shapes directly. Foldseek works by simplifying 3D structures into a linear, one-dimensional representation through its unique ‘3Di alphabet’.</p>
+
+<p>The search results are organised into tabs, allowing you to search against several datasets:</p>
+
+<ul>
+  <li><strong>PDB structures:</strong> Experimentally determined structures from the Protein Data Bank.</li>
+  <li><strong>AFDB50 predicted structures:</strong> Predicted structures from the AFDB, clustered at 50% sequence identity to reduce redundancy.</li>
+  <li><strong>AllTheBacteria</strong>: Predictions for hypothetical proteins from bacterial and archaeal genomes.</li>
+  <li><strong>Big Fantastic Virus Database</strong>: Predictions for viral protein sequences.</li>
+  <li><strong>Kinetoplastid parasites</strong>: Predicted structures for proteins from these parasites.</li>
+  <li><strong>Viro3D:</strong> Predictions for human and animal viruses.</li>
+</ul>
+
+<p><img src="https://www.ebi.ac.uk/training/online/courses/navigating-alphafold-database/wp-content/uploads/sites/303/2026/03/Screenshot-2026-03-05-at-09.49.07-1024x751.png" alt="" /></p>
+
+<p><strong>Foldseek structural similarity results.</strong> The table lists structurally similar proteins found in the PDB. Users can select a result to superimpose its structure onto the query protein in the 3D viewer for direct comparison.</p>
+
+<p>Each row in the results table includes a pairwise sequence alignment, residue range, E-value (statistical significance), sequence identity, and quality metrics like resolution (for PDB structures) and average pLDDT (for predicted structures). You can select and superimpose structures in the 3D viewer to compare their structural alignment.</p>
+
+<p>The alignment is accompanied by an RMSD (Root-Mean-Square Deviation) value, which highlights the average distance between corresponding atoms in the aligned structures.</p>
+
+<h3 id="download-options"><strong>Download Options</strong></h3>
+
+<p>You can download the search results, individual data files, and the aligned 3D models from this interface.</p>
+
+<ul>
+  <li><strong>Results Data:</strong> From the main results table, you can export several types of data for offline analysis:
+    <ul>
+      <li><strong>Tabular data:</strong> Download up to <strong>10,000 rows</strong> of the similarity search results.</li>
+      <li><strong>Structure coordinates:</strong> Download the original coordinate files for individual entries (in PDB or mmCIF format).</li>
+      <li><strong>Validation data:</strong> For structures from the PDB, you can download the validation data as an XML file.</li>
+      <li><strong>Predicted Aligned Error:</strong> For predicted structures, you can also download the Predicted Aligned Error (PAE) data as a <strong>JSON</strong> file.</li>
+    </ul>
+  </li>
+  <li><strong>Aligned Structures:</strong> To download the superimposed 3D models that you have aligned in the viewer, follow these steps:
+    <ul>
+      <li>First, select the desired entries in the results table.</li>
+      <li>Toggle on the <strong>“Align in 3D”</strong> option.</li>
+      <li>Once the structures are aligned, you can download their superimposed coordinates as individual <strong>mmCIF files</strong>.</li>
+    </ul>
+  </li>
+</ul>
+
+<p><img src="https://www.ebi.ac.uk/training/online/courses/navigating-alphafold-database/wp-content/uploads/sites/303/2026/03/Screenshot-2026-03-05-at-09.51.19-1024x817.png" alt="" /></p>
+
+<p><strong>Foldseek structural similarity results.</strong> The “Similar Proteins” view after running a Foldseek search. Several structures have been selected using the “Align in 3D” toggle and are shown superimposed in the viewer. The “Download data” menu is also open, showing the option to export the tabular search results.</p>
+
+<h2 id="2-structure-similarity-cluster">2. <strong>Structure similarity cluster</strong></h2>
+
+<p>The AlphaFold Database also incorporates information about structurally similar proteins by grouping them into clusters. This feature is based on a two-phase clustering process:</p>
+
+<ul>
+  <li><strong>Sequence-based clustering (AFDB50/MMseqs2):</strong> The initial step groups the 214 million UniProtKB protein sequences in the AFDB using MMseqs2.</li>
+  <li><strong>Structure-based clustering (AFDB/Foldseek):</strong> The representative proteins from the first step are then further clustered using Foldseek.</li>
+</ul>
+
+<p>You’ll find a table listing its cluster members. This table provides links to the pages of other proteins in the same cluster, allowing you to compare their structures and explore potential functional relationships quickly. Exploring cluster members can reveal evolutionary relationships, functional similarities, and unexpected connections between proteins.</p>
+
+<p><img src="https://www.ebi.ac.uk/training/online/courses/navigating-alphafold-database/wp-content/uploads/sites/303/2026/03/Screenshot-2026-03-05-at-09.52.02.png" alt="" /></p>
+
+<p><strong>Structure similarity cluster members.</strong> This table lists other proteins that belong to the same structural cluster, enabling easy comparison and exploration of potentially related proteins.</p>
+
+
+												<!-- Navigation Links for Next/Previous Pages -->
+												<div class="vf-u-margin__top--1600"></div>
+												<nav class="vf-pagination" role="navigation" aria-label="Pagination">
+													<ul class="vf-pagination__list">
+														
+														
+
+														
+														
+														
+														
+
+														<!-- Iterate through all pages to find previous and next -->
+														
+
+														<!-- Check course home page -->
+														
+														
+														<!-- Default previous is the course home page, overwritten below if there is an earlier item -->
+														
+														
+														
+														<!-- Check all sections and children -->
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Display Previous and Next links -->
+														
+														<li
+															class="vf-pagination__item vf-pagination__item--previous-page | vf-u-border-color--grey--lightest">
+															<a href="/Navigating-alphafold-database/en/understanding-the-structure-prediction-page/annotations-tab/" class="vf-pagination__link" style="display: table;">
+																<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+																	style="display: table-cell;">
+																	<title>navigation-left-circle-1_1</title>
+																	<path
+																		d="M24,12A12,12,0,1,0,12,24,12.013,12.013,0,0,0,24,12ZM10.293,17.2l-4.5-4.5a1,1,0,0,1,0-1.414l4.5-4.5a1,1,0,1,1,1.414,1.414L9.341,10.571A.25.25,0,0,0,9.518,11H18a1,1,0,0,1,0,2H9.518a.25.25,0,0,0-.177.426l2.366,2.367A1,1,0,0,1,10.293,17.2Z">
+																	</path>
+																</svg>
+																<span class="vf-u-type__text-body--2 vf-u-margin--0"
+																	style="display: table-cell; vertical-align: top;">Annotations tab</span>
+															</a>
+														</li>
+														
+
+														
+														<li
+															class="vf-pagination__item vf-pagination__item--next-page | vf-u-border-color--grey--lightest">
+															<a href="/Navigating-alphafold-database/en/understanding-the-structure-prediction-page/downloading-files/" class="vf-pagination__link" style="display: table;">
+																<span class="vf-u-type__text-body--2 vf-u-margin--0"
+																	style="display: table-cell; vertical-align: top;">Downloading files</span>
+																<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+																	style="display: table-cell;">
+																	<title>navigation-right-circle-1_1</title>
+																	<path
+																		d="M0,12A12,12,0,1,0,12,0,12.014,12.014,0,0,0,0,12ZM13.707,6.791l4.5,4.5a1,1,0,0,1,0,1.414l-4.5,4.5a1,1,0,0,1-1.414-1.414l2.366-2.367A.25.25,0,0,0,14.482,13H6a1,1,0,1,1,0-2h8.482a.25.25,0,0,0,.177-.427L12.293,8.205a1,1,0,0,1,1.414-1.414Z">
+																	</path>
+																</svg>
+															</a>
+														</li>
+														
+											</div>
+											</nav>
+									</div>
+									</section>
+								</div>
+						</div>
+						</article>
+					</div>
+				</div>
+		</div>
+		</main>
+		<script src="https://assets.emblstatic.net/vf/v2.5.26/scripts/scripts.js"></script>
+	</div>
+
+	</div>
+	<footer class="vf-footer vf-minimal-footer  | vf-u-background-color-ui--dark-grey">
+		<div class="vf-footer__inner">
+			<div class="vf-minimal-footer__intro">
+				<a href="https://www.ebi.ac.uk" class="vf-logo">
+					<img class="vf-logo__image"
+						src="https://stable.visual-framework.dev/assets/vf-minimal-footer/assets/embl-ebi-rgb-all-white.png"
+						alt="EMBL-EBI Logo" loading="eager">
+				</a>
+				<p class="vf-footer__notice">BioInfoTraining-Community - A community driven collaborative platform where members
+					can contribute to the translations of the existing content or submit their specific use cases.</p>
+			</div>
+			<div class="vf-footer__licence">
+				<a href="https://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons Attribution 4.0"
+						src="https://trainingcontent.embl.org/themes/custom/ebi_academy/images/CC_BY.png"
+						width="88" height="31"></a>
+				<p class="vf-footer__notice">All materials are free cultural works licensed under a Creative Commons
+					<a class="vf-footer__link vf-u-text-color--white" href="https://creativecommons.org/licenses/by/4.0/">Attribution 4.0
+						International (CC BY 4.0) license</a>, except where further licensing details are provided.</p>
+			</div>
+			<section class="vf-footer__legal vf-grid__col--span-all | vf-grid vf-grid__col-1">
+				<span class="vf-footer__link vf-u-text-color--grey--lightest">Copyright © BioInfoTraining-Community</span>
+				<a class="vf-footer__link vf-u-text-color--white" href="JavaScript:Void(0);">Terms of use</a>
+				<a class="vf-footer__link vf-u-text-color--grey--lightest" href="JavaScript:Void(0);">Contact</a>
+			</section>
+		</div>
+	</footer>
+</body>
+
+</html>
